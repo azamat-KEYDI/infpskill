@@ -1,2 +1,2 @@
-# infpskill
+# infoskill
 тесты для ЕНТ 
